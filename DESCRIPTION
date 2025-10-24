@@ -1,0 +1,10 @@
+Package: WVmisc		
+Type: Package
+Title: William Valdar's miscellaneous R functions
+Version: 0.21
+Date: 2024-08-05
+Author: William Valdar
+Maintainer: William Valdar <william.valdar@unc.edu>
+Description: A minimal collection of functions used throughout W Valdar's code on different projects.
+License: GPL
+LazyLoad: yes
